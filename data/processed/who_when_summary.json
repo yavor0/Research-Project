@@ -1,0 +1,96 @@
+{
+  "dataset": "who_when",
+  "total_traces": 184,
+  "traces_per_subset": {
+    "algorithm_generated": 126,
+    "hand_crafted": 58
+  },
+  "total_steps_per_subset": {
+    "algorithm_generated": 1099,
+    "hand_crafted": 2993
+  },
+  "context_budget_tokens": 128000,
+  "traces_above_context_budget": 0,
+  "per_subset": {
+    "algorithm_generated": {
+      "traces": 126,
+      "total_steps": 1099,
+      "mean_steps": 8.722222222222221,
+      "median_steps": 10.0,
+      "max_steps": 10,
+      "min_steps": 5,
+      "rendered_character_length": {
+        "min": 3415.0,
+        "mean": 12428.753968253968,
+        "median": 9060.0,
+        "max": 113267.0,
+        "p95": 28458.0
+      },
+      "approx_rendered_tokens": {
+        "min": 853.75,
+        "mean": 3107.188492063492,
+        "median": 2265.0,
+        "max": 28316.75,
+        "p95": 7114.5
+      },
+      "traces_above_context_budget": 0,
+      "trace_ids_above_context_budget": []
+    },
+    "hand_crafted": {
+      "traces": 58,
+      "total_steps": 2993,
+      "mean_steps": 51.60344827586207,
+      "median_steps": 32.5,
+      "max_steps": 130,
+      "min_steps": 5,
+      "rendered_character_length": {
+        "min": 6770.0,
+        "mean": 67485.06896551725,
+        "median": 44258.5,
+        "max": 312950.0,
+        "p95": 173623.0
+      },
+      "approx_rendered_tokens": {
+        "min": 1692.5,
+        "mean": 16871.26724137931,
+        "median": 11064.625,
+        "max": 78237.5,
+        "p95": 43405.75
+      },
+      "traces_above_context_budget": 0,
+      "trace_ids_above_context_budget": []
+    }
+  },
+  "validation": {
+    "valid": true,
+    "checks": {
+      "trace_id_values_are_unique": true,
+      "both_subsets_are_represented": true,
+      "expected_trace_counts_match": true,
+      "expected_total_trace_count_matches": true,
+      "all_expected_files_loaded": true,
+      "every_gold_step_is_integer": true,
+      "every_gold_step_points_to_existing_step": true,
+      "no_raw_history_entries_are_dropped": true,
+      "websurfer_normalization_occurred_where_needed": true,
+      "algorithm_generated_actor_extraction_uses_name": true,
+      "hand_crafted_actor_target_parsing_works": true,
+      "every_prepared_trace_has_non_empty_agents": true,
+      "no_prepared_trace_contains_answer_fields": true,
+      "renderer_excludes_gold_answer_and_context_fields": true
+    },
+    "errors": [],
+    "counts": {
+      "total_traces": 184,
+      "traces_per_subset": {
+        "algorithm_generated": 126,
+        "hand_crafted": 58
+      },
+      "total_source_files": 184,
+      "loaded_source_files": 184,
+      "websurfer_normalizations_needed": 2
+    },
+    "missing_files": [],
+    "unexpected_files": []
+  }
+}
